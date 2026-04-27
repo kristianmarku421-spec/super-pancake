@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<title>Skedina Pro</title>
+<style>
+body {
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  margin: 0;
+}
+header {
+  background: #1e293b;
+  padding: 15px;
+  text-align: center;
+  font-size: 24px;
+}
+.container {
+  padding: 20px;
+}
+.card {
+  background: #1e293b;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+.match {
+  display: flex;
+  justify-content: space-between;
+}
+.tip {
+  color: #22c55e;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>⚽ Skedina Ditore</header>
+
+<div class="container">
+
+  <div class="card">
+    <h3>🔥 Skedina e Sotme</h3>
+    
+    <div class="match">
+      <span>Real Madrid vs Barcelona</span>
+      <span class="tip">1X</span>
+    </div>
+
+    <div class="match">
+      <span>Man City vs Liverpool</span>
+      <span class="tip">Over 2.5</span>
+    </div>
+
+    <p>Kuota totale: 2.10</p>
+  </div>
+
+  <div class="card">
+    <h3>📊 Analiza</h3>
+    <p>Real Madrid në formë të mirë, Barcelona me mungesa në mbrojtje.</p>
+  </div>
+
+</div>
+
+</body>
+</html>
